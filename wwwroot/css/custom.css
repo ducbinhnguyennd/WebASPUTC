@@ -1,0 +1,12 @@
+.table-users {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table-users th, .table-users td {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+}
+.table-users th {
+  text-align: left;
+  background: #f5f5f5;
+}
